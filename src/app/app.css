@@ -1,0 +1,42 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #303780;
+  color: white;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+.router-outlet {
+  flex: 1;
+  padding: 20px;
+}
+
+footer {
+  background-color: #008044;
+  color: white;
+  padding: 15px;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}

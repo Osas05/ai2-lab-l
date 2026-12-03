@@ -1,0 +1,49 @@
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 10px 0;
+  padding: 10px;
+  background-color: white;
+  border: 1px solid #cccccc;
+  max-width: 500px;
+}
+
+input {
+  margin-right: 10px;
+}
+
+.add-form {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.add-form input {
+  padding: 8px;
+}
+
+button {
+  padding: 9px 15px;
+  background-color: #303780;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+  background-color: #eeeeee;
+}
+
+.archive-button {
+  margin-top: 15px;
+  background-color: #008044;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+}
